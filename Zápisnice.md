@@ -1,1 +1,0 @@
- Stránka na zber zápisníc zo stretnutí tímu
