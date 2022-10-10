@@ -1,0 +1,14 @@
+# Zápisnice
+
+***
+
+
+##### [22.09.2022][z1]
+##### [29.09.2022][z2]
+##### [3.10.2022][z3]
+##### [10.10.2022][z4]
+
+[z1]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/22.09.2022
+[z2]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/29.09.2022
+[z3]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/3.10.2022
+[z4]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/10.10.2022
