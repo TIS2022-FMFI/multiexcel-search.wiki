@@ -1,8 +1,8 @@
 # Zápisnice
-### [22.09.2022 zápisnica č.1][z1]
-### [29.09.2022 zápisnica č.2][z2]
-### [3.10.2022 zápisnica č.3][z3]
-### [10.10.2022 zápisnica č.4][z4]
+### [22.09.2022 zápisnica č. 1][z1]
+### [29.09.2022 zápisnica č. 2][z2]
+### [3.10.2022 zápisnica č. 3][z3]
+### [10.10.2022 zápisnica č. 4][z4]
 
 [z1]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/22.09.2022
 [z2]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/29.09.2022
