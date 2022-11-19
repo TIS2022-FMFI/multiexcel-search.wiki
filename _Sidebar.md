@@ -7,6 +7,7 @@
 ### [24.10.2022 zápisnica č. 6][z6]
 ### [31.10.2022 zápisnica č. 7][z7]
 ### [07.11.2022 zápisnica č. 8][z8]
+### [19.11.2022 zápisnica č. 9][z9]
 
 [z1]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/22.09.2022
 [z2]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/29.09.2022
@@ -16,3 +17,4 @@
 [z6]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/24.10.2022
 [z7]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/31.10.2022
 [z8]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/07.11.2022
+[z9]: https://github.com/TIS2022-FMFI/multiexcel-search/wiki/19.11.2022
